@@ -1,0 +1,47 @@
+*{
+	padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+	
+html{
+	background-color: hsl(212, 45%, 89%);
+	font-family: 'inter',sans-serif;
+	color: hsl(0,0%,100%);
+	font-size: 14px	
+}
+#card{
+	max-width: 300px;
+	margin: 80px auto;
+	background-color: white;
+	display: block;
+	border-radius: 20px;
+	text-align: center;
+	padding: 10px 15px;	
+
+}
+#title{
+	font-weight: 400;
+	margin-top:20px ;
+	margin-bottom: 5px;
+    color: black;
+    font-weight:bold;
+    font-size: 20px;
+
+}
+#paragraph{
+	color: black;
+	margin-top: 20px;
+    margin-bottom: 30px;
+}  
+
+
+#avatar img{
+	margin-top: 10px;
+	width: 270px;
+	height: 300px;
+	border-radius: 10px;
+
+
+}
+
